@@ -31,7 +31,7 @@ master key can be anything you want
 ## now you can also delete items!
 
 do this:
-`esDelete("Your Password")`
+`esDelete("Your Key" , "Your Password")`
 
 ## do you want to delete all items?
 do this:
