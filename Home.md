@@ -18,7 +18,8 @@ es("password" , undefined , "MSADEV")
 
 **perfect!**
 
-## now you want to see all of your setted ESStorages?
+## now you want to see all of your stored ESStorages?
+it's easy
 1. write:`esShowAll("MasterKeyYouWant")`
 master key can be anything you want
 2. Run your project once, and the key will be stored permanently.
