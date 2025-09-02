@@ -28,6 +28,15 @@ master key can be anything you want
 3. Delete your master key from the function call (for safety).
 
 4. Later whenever you want to see all stored items, just use:`esShowAll("YourMasterKey")`
+## now you can also delete items!
+
+do this:
+`esDelete("Your Password")`
+
+## do you want to delete all items?
+do this:
+
+`esDeleteAll("Master Key you stored for esShowAll")`
 
 ***
 did you see how much is this easy?
