@@ -6,6 +6,7 @@ Welcome to the ESStorage wiki!
 <== this is **NOT Safe**
 
 to make it safe, write down this code:
+
 `es("password" , "1234" , "MSADEV")` 
 
 set your password in last index to make it safe
